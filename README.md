@@ -29,7 +29,6 @@ My primary focus is on the .NET ecosystem and web development, working with back
 - Git & GitHub
 - REST APIs
 - Entity Framework
-- Dapper
 - JWT Authentication
 - Swagger / OpenAPI
 
@@ -53,8 +52,6 @@ I am constantly improving my technical skills, deepening my understanding of sof
 - Advanced ASP.NET Core
 - Entity Framework
 - Software Testing
-- Docker
-- Microsoft Azure
 - Professional English
 
 ## Contact
